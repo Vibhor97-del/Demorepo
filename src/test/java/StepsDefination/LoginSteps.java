@@ -46,6 +46,7 @@ public class LoginSteps {
 
     @And("User clicks on login button")
     public void user_clicks_on_login_button() {
+        System.out.println("click on login" );
         loginpf.clicklogin();
 
     }
